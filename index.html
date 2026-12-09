@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kelas XII TKJ - SMK ZAINUL ULUM</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Default (Plus Jakarta Sans & Poppins), Cyber (JetBrains Mono & Share Tech Mono), Neon (Orbitron & Rajdhani) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&family=Orbitron:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@600;700;800;900&family=Rajdhani:wght@600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        display: ['"Poppins"', 'sans-serif'],
+                        cyber: ['"Share Tech Mono"', '"JetBrains Mono"', 'monospace'],
+                        neon: ['"Orbitron"', '"Rajdhani"', 'sans-serif'],
+                    },
+                    colors: {
+                        tkjYellow: '#FACC15',
+                        tkjYellowDark: '#EAB308',
+                        tkjBlue: '#38BDF8',
+                        tkjRoyal: '#1D4ED8',
+                        tkjNavy: '#1E3A8A',
+                        tkjBlack: '#0F172A',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* =========================================================
+           1. TEMA DEFAULT (NEO-BRUTALISM CLEAN)
+        ========================================================== */
+        body {
+            background-color: #FFFFFF;
+            background-image:
+                radial-gradient(circle at 8% 6%, rgba(56, 189, 248, 0.16) 0%, transparent 32%),
+                radial-gradient(circle at 92% 14%, rgba(250, 204, 21, 0.18) 0%, transparent 34%),
+                radial-gradient(circle at 12% 55%, rgba(250, 204, 21, 0.12) 0%, transparent 36%),
+                radial-gradient(circle at 90% 82%, rgba(56, 189, 248, 0.15) 0%, transparent 36%),
+                radial-gradient(#CBD5E1 1.35px, transparent 1.35px);
+            background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 22px 22px;
+            background-attachment: fixed;
+            color: #0F172A;
+            overflow-x: hidden;
+            transition: background-color 0.4s ease, color 0.4s ease;
+        }
+
+        .neo-dot-bg {
+            background-color: #FFFFFF;
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(56, 189, 248, 0.25) 0%, transparent 42%),
+                radial-gradient(circle at 85% 85%, rgba(250, 204, 21, 0.28) 0%, transparent 45%),
+                radial-gradient(#CBD5E1 1.4px, transparent 1.4px);
+            background-size: 100% 100%, 100% 100%, 22px 22px;
+        }
+
+        .neo-dark-dot {
+            background-color: #0F172A;
+            background-image: radial-gradient(rgba(148, 163, 184, 0.18) 1.3px, transparent 1.3px);
+            background-size: 22px 22px;
+        }
+
+        .neo-card {
+            border: 2px solid #0F172A;
+            box-shadow: 5px 5px 0px #0F172A;
+            transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.35s ease, border-color 0.35s ease;
+        }
+
+        .neo-card-hover:hover {
+            transform: translate(-2px, -3px);
+            box-shadow: 7px 8px 0px #0F172A;
+        }
+
+        .neo-btn {
+            border: 2px solid #0F172A;
+            box-shadow: 4px 4px 0px #0F172A;
+            transition: transform 0.18s ease, box-shadow 0.18s ease, background-color 0.18s ease, border-color 0.3s ease;
+        }
+
+        .neo-btn:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px #0F172A;
+        }
+
+        .neo-btn:active {
+            transform: translate(2px, 2px);
+            box-shadow: 1px 1px 0px #0F172A;
+        }
+
+        .neo-pill-highlight {
+            background: linear-gradient(120deg, #FACC15 0%, #38BDF8 100%);
+            border: 2px solid #0F172A;
+            box-shadow: 3px 3px 0px #0F172A;
+        }
+
+        .nav-float {
+            position: relative;
+            border: 2px solid transparent;
+            transition: transform 0.25s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.25s ease, color 0.2s ease;
+        }
+
+        .nav-float:hover,
+        .nav-float:active,
+        .nav-float:focus {
+            transform: translateY(-4px);
+            border-color: #0F172A;
+            background-color: #F8FAFC;
+            box-shadow: 3px 3px 0px #0F172A;
+        }
+
+        .nav-float.nav-active {
+            background-color: #FACC15;
+            color: #0F172A;
+            border: 2px solid #0F172A;
+            transform: translateY(-4px);
+            box-shadow: 3px 3px 0px #0F172A;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+
+        .intro-exit {
+            opacity: 0 !important;
+            transform: translateY(-100%) !important;
+            pointer-events: none !important;
+        }
+
+        /* =========================================================
+           2. TEMA CYBER (HACKER / NETWORK BREACH / MATRIX RAIN)
+        ========================================================== */
+        body.theme-cyber {
+            background-color: #020804;
+            background-image:
+                linear-gradient(rgba(0, 255, 65, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 255, 65, 0.04) 1px, transparent 1px);
+            background-size: 28px 28px;
+            color: #a7f3d0;
+            font-family: 'JetBrains Mono', 'Share Tech Mono', monospace !important;
+        }
+
+        body.theme-cyber .font-display,
+        body.theme-cyber h1,
+        body.theme-cyber h2,
+        body.theme-cyber h3,
+        body.theme-cyber h4 {
+            font-family: 'Share Tech Mono', 'JetBrains Mono', monospace !important;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        body.theme-cyber #main-header {
+            background-color: rgba(2, 12, 6, 0.9) !important;
+            border-bottom: 1.5px solid #00ff41 !important;
+            box-shadow: 0 0 18px rgba(0, 255, 65, 0.25) !important;
+        }
+
+        body.theme-cyber #header-logo-box {
+            border-color: #00ff41 !important;
+            background-color: #04150a !important;
+            box-shadow: 0 0 12px rgba(0, 255, 65, 0.6) !important;
+        }
+
+        body.theme-cyber #brand-kelas,
+        body.theme-cyber #brand-sekolah {
+            color: #00ff41 !important;
+            text-shadow: 0 0 8px rgba(0, 255, 65, 0.85);
+        }
+
+        body.theme-cyber .neo-pill-highlight {
+            background: rgba(0, 255, 65, 0.16) !important;
+            border: 1.5px solid #00ff41 !important;
+            color: #00ff41 !important;
+            box-shadow: 0 0 12px rgba(0, 255, 65, 0.45) !important;
+        }
+
+        /* Kolom & Kartu Tema Cyber: Sudut Terminal Tajam & Garis Scanline */
+        body.theme-cyber .neo-card {
+            background: linear-gradient(145deg, rgba(3, 18, 9, 0.92), rgba(2, 10, 5, 0.96)) !important;
+            border: 1.5px solid #00ff41 !important;
+            border-radius: 10px !important;
+            box-shadow: 0 0 16px rgba(0, 255, 65, 0.2), inset 0 0 24px rgba(0, 255, 65, 0.06) !important;
+            color: #d1fae5 !important;
+            backdrop-filter: blur(6px);
+        }
+
+        body.theme-cyber .neo-card-hover:hover {
+            transform: translateY(-4px);
+            border-color: #39ff14 !important;
+            box-shadow: 0 0 26px rgba(0, 255, 65, 0.55), inset 0 0 20px rgba(0, 255, 65, 0.14) !important;
+        }
+
+        body.theme-cyber .neo-btn {
+            background-color: rgba(0, 255, 65, 0.15) !important;
+            color: #00ff41 !important;
+            border: 1.5px solid #00ff41 !important;
+            border-radius: 8px !important;
+            box-shadow: 0 0 12px rgba(0, 255, 65, 0.35) !important;
+        }
+
+        body.theme-cyber .neo-btn:hover {
+            background-color: #00ff41 !important;
+            color: #020804 !important;
+            box-shadow: 0 0 20px rgba(0, 255, 65, 0.85) !important;
+        }
+
+        body.theme-cyber .text-tkjNavy,
+        body.theme-cyber .text-tkjBlack {
+            color: #00ff41 !important;
+        }
+
+        body.theme-cyber .text-slate-800,
+        body.theme-cyber .text-slate-700,
+        body.theme-cyber .text-slate-900 {
+            color: #86efac !important;
+        }
+
+        body.theme-cyber .bg-white,
+        body.theme-cyber .bg-slate-50,
+        body.theme-cyber .bg-slate-100 {
+            background-color: rgba(4, 22, 11, 0.88) !important;
+        }
+
+        body.theme-cyber .bg-tkjYellow,
+        body.theme-cyber .bg-tkjBlue,
+        body.theme-cyber .bg-tkjBlack {
+            background-color: rgba(0, 255, 65, 0.14) !important;
+            border-color: #00ff41 !important;
+            color: #00ff41 !important;
+        }
+
+        body.theme-cyber .bg-tkjYellow\/25,
+        body.theme-cyber .bg-tkjBlue\/25,
+        body.theme-cyber .bg-tkjYellow\/20 {
+            background-color: rgba(0, 255, 65, 0.08) !important;
+            border-color: #00ff41 !important;
+        }
+
+        body.theme-cyber .nav-float {
+            color: #6ee7b7 !important;
+            border-radius: 6px !important;
+        }
+
+        body.theme-cyber .nav-float:hover {
+            background-color: rgba(0, 255, 65, 0.14) !important;
+            border-color: #00ff41 !important;
+            color: #00ff41 !important;
+            box-shadow: 0 0 12px rgba(0, 255, 65, 0.45) !important;
+        }
+
+        body.theme-cyber .nav-float.nav-active {
+            background-color: #00ff41 !important;
+            color: #020804 !important;
+            border-color: #00ff41 !important;
+            box-shadow: 0 0 15px rgba(0, 255, 65, 0.75) !important;
+        }
+
+        /* Garis Bracket Struktur pada Tema Cyber */
+        body.theme-cyber #struktur .bg-tkjBlack {
+            background-color: #00ff41 !important;
+            box-shadow: 0 0 10px #00ff41;
+        }
+        body.theme-cyber #struktur .border-tkjBlack {
+            border-color: #00ff41 !important;
+        }
+
+        /* Section Gallery pada Tema Cyber */
+        body.theme-cyber .neo-dark-dot {
+            background-color: rgba(2, 12, 6, 0.92) !important;
+            border-color: #00ff41 !important;
+        }
+        body.theme-cyber #gallery .group {
+            border-color: #00ff41 !important;
+            box-shadow: 0 0 16px rgba(0, 255, 65, 0.35) !important;
+            border-radius: 10px !important;
+        }
+
+        /* =========================================================
+           3. TEMA NEON (CYBERPUNK NEON TUBE LIGHT & FLICKER INTRO)
+        ========================================================== */
+        body.theme-neon {
+            background-color: #060412;
+            background-image:
+                radial-gradient(circle at 12% 18%, rgba(255, 0, 234, 0.16) 0%, transparent 38%),
+                radial-gradient(circle at 88% 22%, rgba(0, 243, 255, 0.18) 0%, transparent 40%),
+                radial-gradient(circle at 50% 82%, rgba(139, 92, 246, 0.16) 0%, transparent 45%),
+                radial-gradient(rgba(0, 243, 255, 0.14) 1px, transparent 1px);
+            background-size: 100% 100%, 100% 100%, 100% 100%, 26px 26px;
+            background-attachment: fixed;
+            color: #f1f5f9;
+            font-family: 'Rajdhani', sans-serif !important;
+        }
+
+        body.theme-neon .font-display,
+        body.theme-neon h1,
+        body.theme-neon h2,
+        body.theme-neon h3,
+        body.theme-neon h4 {
+            font-family: 'Orbitron', sans-serif !important;
+            letter-spacing: 0.04em;
+        }
+
+        body.theme-neon #main-header {
+            background-color: rgba(9, 6, 26, 0.88) !important;
+            border-bottom: 2px solid #00f3ff !important;
+            box-shadow: 0 4px 25px rgba(0, 243, 255, 0.35), 0 0 12px rgba(255, 0, 234, 0.25) !important;
+        }
+
+        body.theme-neon #header-logo-box {
+            border-color: #ff00ea !important;
+            background-color: #0d0826 !important;
+            box-shadow: 0 0 14px #ff00ea, inset 0 0 8px #00f3ff !important;
+        }
+
+        /* Animasi Lampu Neon Menyala (Redup - Menyala Berulang) */
+        @keyframes neonTubeFlicker {
+            0%, 100% {
+                opacity: 1;
+                text-shadow:
+                    0 0 4px #fff,
+                    0 0 11px #00f3ff,
+                    0 0 22px #00f3ff,
+                    0 0 40px #00f3ff;
+            }
+            18% {
+                opacity: 0.32;
+                text-shadow: none;
+            }
+            20% {
+                opacity: 1;
+                text-shadow:
+                    0 0 4px #fff,
+                    0 0 12px #00f3ff,
+                    0 0 25px #00f3ff;
+            }
+            23% {
+                opacity: 0.25;
+                text-shadow: none;
+            }
+            26% {
+                opacity: 0.95;
+                text-shadow:
+                    0 0 5px #fff,
+                    0 0 14px #00f3ff,
+                    0 0 28px #00f3ff;
+            }
+            55% {
+                opacity: 0.72;
+                text-shadow:
+                    0 0 3px #fff,
+                    0 0 8px #00f3ff;
+            }
+            72% {
+                opacity: 0.22;
+                text-shadow: none;
+            }
+            75% {
+                opacity: 1;
+                text-shadow:
+                    0 0 5px #fff,
+                    0 0 15px #00f3ff,
+                    0 0 30px #00f3ff,
+                    0 0 45px #00f3ff;
+            }
+        }
+
+        @keyframes neonPinkTubeFlicker {
+            0%, 100% {
+                opacity: 1;
+                text-shadow:
+                    0 0 4px #fff,
+                    0 0 10px #ff00ea,
+                    0 0 20px #ff00ea,
+                    0 0 36px #ff00ea;
+            }
+            30% {
+                opacity: 0.35;
+                text-shadow: none;
+            }
+            33% {
+                opacity: 1;
+                text-shadow:
+                    0 0 4px #fff,
+                    0 0 12px #ff00ea,
+                    0 0 24px #ff00ea;
+            }
+            64% {
+                opacity: 0.28;
+                text-shadow: none;
+            }
+            67% {
+                opacity: 1;
+                text-shadow:
+                    0 0 5px #fff,
+                    0 0 14px #ff00ea,
+                    0 0 28px #ff00ea;
+            }
+        }
+
+        @keyframes neonBoxPulse {
+            0%, 100% {
+                box-shadow: 0 0 14px rgba(0, 243, 255, 0.35), 0 0 24px rgba(255, 0, 234, 0.2), inset 0 0 12px rgba(0, 243, 255, 0.08);
+            }
+            50% {
+                box-shadow: 0 0 6px rgba(0, 243, 255, 0.15), 0 0 10px rgba(255, 0, 234, 0.12), inset 0 0 6px rgba(0, 243, 255, 0.03);
+            }
+        }
+
+        body.theme-neon #brand-kelas {
+            color: #e0faff !important;
+            animation: neonTubeFlicker 3.6s infinite ease-in-out;
+        }
+
+        body.theme-neon #brand-tkj-pill {
+            background: rgba(255, 0, 234, 0.18) !important;
+            border: 1.5px solid #ff00ea !important;
+            color: #ff9ef7 !important;
+            box-shadow: 0 0 14px rgba(255, 0, 234, 0.7), inset 0 0 8px rgba(255, 0, 234, 0.4) !important;
+            animation: neonPinkTubeFlicker 4.1s infinite ease-in-out;
+        }
+
+        body.theme-neon #brand-sekolah {
+            color: #ff7bf5 !important;
+            animation: neonPinkTubeFlicker 3.2s infinite ease-in-out;
+        }
+
+        /* Kolom & Kartu Tema Neon: Glowing Cyan-Magenta */
+        body.theme-neon .neo-card {
+            background: linear-gradient(155deg, rgba(16, 11, 44, 0.92), rgba(9, 6, 28, 0.96)) !important;
+            border: 2px solid #00f3ff !important;
+            border-radius: 22px !important;
+            box-shadow: 0 0 18px rgba(0, 243, 255, 0.35), 0 0 30px rgba(255, 0, 234, 0.18), inset 0 0 16px rgba(0, 243, 255, 0.08) !important;
+            color: #f8fafc !important;
+            animation: neonBoxPulse 4.5s infinite ease-in-out;
+        }
+
+        body.theme-neon .neo-card-hover:hover {
+            transform: translateY(-4px);
+            border-color: #ff00ea !important;
+            box-shadow: 0 0 24px rgba(255, 0, 234, 0.65), 0 0 38px rgba(0, 243, 255, 0.4) !important;
+        }
+
+        body.theme-neon .neo-btn {
+            background: linear-gradient(90deg, rgba(0, 243, 255, 0.2), rgba(255, 0, 234, 0.2)) !important;
+            color: #00f3ff !important;
+            border: 1.5px solid #00f3ff !important;
+            box-shadow: 0 0 14px rgba(0, 243, 255, 0.45) !important;
+        }
+
+        body.theme-neon .neo-btn:hover {
+            background: #ff00ea !important;
+            border-color: #ff00ea !important;
+            color: #ffffff !important;
+            box-shadow: 0 0 22px rgba(255, 0, 234, 0.85) !important;
+        }
+
+        body.theme-neon .text-tkjNavy,
+        body.theme-neon .text-tkjBlack {
+            color: #00f3ff !important;
+            text-shadow: 0 0 12px rgba(0, 243, 255, 0.55);
+        }
+
+        body.theme-neon .text-slate-800,
+        body.theme-neon .text-slate-700,
+        body.theme-neon .text-slate-900 {
+            color: #cbd5e1 !important;
+        }
+
+        body.theme-neon .bg-white,
+        body.theme-neon .bg-slate-50,
+        body.theme-neon .bg-slate-100 {
+            background-color: rgba(15, 10, 42, 0.9) !important;
+        }
+
+        body.theme-neon .bg-tkjYellow,
+        body.theme-neon .bg-tkjBlack {
+            background-color: rgba(255, 0, 234, 0.18) !important;
+            border-color: #ff00ea !important;
+            color: #ff8df6 !important;
+            box-shadow: 0 0 14px rgba(255, 0, 234, 0.4) !important;
+        }
+
+        body.theme-neon .bg-tkjBlue {
+            background-color: rgba(0, 243, 255, 0.18) !important;
+            border-color: #00f3ff !important;
+            color: #7df9ff !important;
+            box-shadow: 0 0 14px rgba(0, 243, 255, 0.4) !important;
+        }
+
+        body.theme-neon .bg-tkjYellow\/25,
+        body.theme-neon .bg-tkjYellow\/20 {
+            background-color: rgba(255, 0, 234, 0.1) !important;
+            border-color: #ff00ea !important;
+        }
+
+        body.theme-neon .bg-tkjBlue\/25 {
+            background-color: rgba(0, 243, 255, 0.1) !important;
+            border-color: #00f3ff !important;
+        }
+
+        body.theme-neon .nav-float {
+            color: #e2e8f0 !important;
+        }
+
+        body.theme-neon .nav-float:hover {
+            background-color: rgba(0, 243, 255, 0.15) !important;
+            border-color: #00f3ff !important;
+            color: #00f3ff !important;
+            box-shadow: 0 0 14px rgba(0, 243, 255, 0.6) !important;
+        }
+
+        body.theme-neon .nav-float.nav-active {
+            background: linear-gradient(90deg, #00f3ff, #ff00ea) !important;
+            color: #060412 !important;
+            border-color: #ffffff !important;
+            box-shadow: 0 0 18px rgba(0, 243, 255, 0.85), 0 0 24px rgba(255, 0, 234, 0.65) !important;
+        }
+
+        /* Garis Bracket Struktur pada Tema Neon */
+        body.theme-neon #struktur .bg-tkjBlack {
+            background-color: #00f3ff !important;
+            box-shadow: 0 0 12px #00f3ff, 0 0 20px #ff00ea;
+        }
+        body.theme-neon #struktur .border-tkjBlack {
+            border-color: #ff00ea !important;
+            box-shadow: 0 -2px 12px rgba(255, 0, 234, 0.5);
+        }
+
+        /* Section Gallery pada Tema Neon */
+        body.theme-neon .neo-dark-dot {
+            background-color: rgba(8, 5, 24, 0.94) !important;
+            border-color: #ff00ea !important;
+            box-shadow: 0 0 25px rgba(255, 0, 234, 0.3);
+        }
+        body.theme-neon #gallery .group {
+            border-color: #00f3ff !important;
+            box-shadow: 0 0 18px rgba(0, 243, 255, 0.45), 0 0 26px rgba(255, 0, 234, 0.3) !important;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-tkjYellow selection:text-tkjBlack">
+
+    <!-- =========================================================
+         CANVAS ANIMASI MATRIX RAIN (KHUSUS TEMA CYBER)
+    ========================================================== -->
+    <canvas id="matrix-canvas" class="fixed inset-0 z-0 pointer-events-none hidden opacity-45"></canvas>
+
+    <!-- =========================================================
+         1. HALAMAN INTRO / SPLASH SCREEN (NEO-BRUTALISM CLEAN)
+    ========================================================== -->
+    <div id="intro-screen" class="fixed inset-0 z-[99999] pointer-events-auto flex flex-col items-center justify-center neo-dot-bg px-5 text-center transition-all duration-700 ease-in-out">
+        <!-- Dekorasi Sudut Neo-Brutalism -->
+        <div class="pointer-events-none fixed top-6 left-6 hidden sm:flex items-center gap-2">
+            <span class="h-4 w-4 rounded-full bg-tkjYellow border-2 border-tkjBlack"></span>
+            <span class="h-4 w-4 rounded-full bg-tkjBlue border-2 border-tkjBlack"></span>
+            <span class="h-4 w-4 rounded-full bg-tkjBlack"></span>
+        </div>
+
+        <!-- Kartu Utama Intro -->
+        <div class="relative z-10 max-w-xl w-full rounded-[28px] bg-white p-7 sm:p-11 neo-card flex flex-col items-center">
+            <!-- Badge Identitas Sekolah -->
+            <div class="mb-6 inline-flex items-center gap-2 rounded-full bg-tkjYellow border-2 border-tkjBlack px-4 py-1.5 text-[11px] sm:text-xs font-extrabold tracking-wider text-tkjBlack uppercase shadow-[3px_3px_0px_#0F172A]">
+                <span class="h-2.5 w-2.5 rounded-full bg-tkjBlack animate-ping"></span>
+                SMK ZAINUL ULUM &bull; XII TKJ
+            </div>
+
+            <!-- Judul Utama Intro dengan Kotak Highlight -->
+            <h1 class="font-display text-3xl sm:text-5xl font-black tracking-tight text-tkjBlack leading-snug mb-4">
+                Welcome to
+                <span class="mt-2 inline-block rounded-2xl px-4 py-1.5 neo-pill-highlight text-tkjBlack">
+                    Website TKJ
+                </span>
+            </h1>
+
+            <p class="text-slate-700 text-sm sm:text-base font-semibold max-w-md mb-8">
+                Teknik Komputer &amp; Jaringan
+            </p>
+
+            <!-- Tombol Masuk dalam Website -->
+            <div id="enter-box" class="relative z-20 w-full max-w-xs sm:max-w-sm">
+                <button id="enter-btn" type="button" onclick="enterSite()"
+                    class="w-full pointer-events-auto cursor-pointer select-none rounded-2xl bg-tkjYellow hover:bg-yellow-300 px-7 py-4 text-tkjBlack font-display font-extrabold text-base sm:text-lg neo-btn flex items-center justify-center gap-3">
+                    <span>Masuk dalam Website</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- Container Animasi Loading 1% - 100% -->
+            <div id="loading-box" class="hidden w-full max-w-xs sm:max-w-md flex-col items-center">
+                <div class="w-full flex items-center justify-between text-xs sm:text-sm font-extrabold mb-2.5">
+                    <span class="text-tkjNavy flex items-center gap-2">
+                        <i class="fa-solid fa-network-wired text-tkjRoyal animate-pulse"></i>
+                        Membuka Website XII TKJ...
+                    </span>
+                    <span id="loading-percent" class="rounded-lg bg-tkjYellow border-2 border-tkjBlack px-2.5 py-0.5 font-display text-base sm:text-lg font-black text-tkjBlack shadow-[2px_2px_0px_#0F172A]">1%</span>
+                </div>
+                <!-- Progress Bar Berbingkai Hitam -->
+                <div class="h-5 w-full overflow-hidden rounded-full bg-slate-100 p-0.5 border-2 border-tkjBlack shadow-[3px_3px_0px_#0F172A]">
+                    <div id="loading-bar" class="h-full w-[1%] rounded-full bg-gradient-to-r from-tkjBlue via-sky-400 to-tkjYellow border-r-2 border-tkjBlack"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         2. NAVIGASI / HEADER UTAMA (DENGAN PENGATURAN & INTRO BERULANG)
+    ========================================================== -->
+    <header id="main-header" class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b-2 border-tkjBlack transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="header-inner" class="flex flex-col md:flex-row items-stretch md:items-center justify-between py-3 md:h-20 gap-2.5 md:gap-4 transition-all duration-300">
+                <!-- Baris Atas Mobile / Sisi Kiri Desktop: Logo + Tombol Pengaturan Mobile -->
+                <div class="flex items-center justify-between w-full md:w-auto">
+                    <!-- Logo & Identitas Kelas (Target Animasi Matrix & Lampu Neon Berulang) -->
+                    <a href="#home" class="flex items-center gap-3 group">
+                        <div id="header-logo-box" class="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full overflow-hidden bg-white p-1 border-2 border-tkjBlack shadow-[3px_3px_0px_#0F172A] transition-transform duration-300 group-hover:scale-105">
+                            <img id="logo-kelas" src="https://cdn.zass.in/NcLXfKpHl6.jpg" alt="Logo XII TKJ" onerror="this.onerror=null;this.src='https://placehold.co/100x100/FACC15/0F172A?text=XII+TKJ';" class="h-full w-full rounded-full object-cover">
+                        </div>
+                        <div class="text-left">
+                            <div class="flex items-center gap-1.5">
+                                <span id="brand-kelas" data-original="KELAS" class="font-display font-black text-base sm:text-lg text-tkjBlack leading-none">
+                                    KELAS
+                                </span>
+                                <span id="brand-tkj-pill" data-original="XII TKJ" class="rounded-lg px-2 py-0.5 font-display font-black text-xs sm:text-sm text-tkjBlack neo-pill-highlight leading-none">
+                                    XII TKJ
+                                </span>
+                            </div>
+                            <span id="brand-sekolah" data-original="SMK ZAINUL ULUM" class="block text-[11px] sm:text-xs font-extrabold tracking-wider text-tkjNavy mt-1">
+                                SMK ZAINUL ULUM
+                            </span>
+                        </div>
+                    </a>
+
+                    <!-- Tombol Pengaturan Versi Mobile (Tampil di samping kanan logo pada layar kecil) -->
+                    <div class="md:hidden">
+                        <button type="button" onclick="toggleSettingsPanel(event)" aria-label="Buka Pengaturan Tema"
+                            class="settings-trigger-btn group flex items-center gap-1.5 rounded-xl bg-tkjYellow hover:bg-yellow-300 px-3 py-2 text-tkjBlack neo-btn cursor-pointer select-none">
+                            <i class="fa-solid fa-gear text-sm transition-transform duration-500 group-hover:rotate-90"></i>
+                            <span class="text-xs font-display font-black uppercase tracking-wide">Pengaturan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Sisi Kanan Desktop: Menu Utama + Tombol Pengaturan -->
+                <div class="flex items-center justify-between md:justify-end gap-2 sm:gap-3 w-full md:w-auto">
+                    <!-- Menu Utama dengan Animasi Mengambang & Active Scroll-Spy -->
+                    <nav id="main-nav" aria-label="Navigasi Utama" class="w-full md:w-auto flex items-center justify-start sm:justify-center overflow-x-auto no-scrollbar py-1.5 px-1 gap-1.5 sm:gap-2">
+                        <a href="#home" data-section="home" class="nav-link nav-float nav-active shrink-0 rounded-xl px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-extrabold text-tkjBlack">
+                            Home
+                        </a>
+                        <a href="#tentang" data-section="tentang" class="nav-link nav-float shrink-0 rounded-xl px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-extrabold text-tkjBlack">
+                            Tentang
+                        </a>
+                        <a href="#struktur" data-section="struktur" class="nav-link nav-float shrink-0 rounded-xl px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-extrabold text-tkjBlack">
+                            Struktur
+                        </a>
+                        <a href="#media" data-section="media" class="nav-link nav-float shrink-0 rounded-xl px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-extrabold text-tkjBlack">
+                            Media
+                        </a>
+                        <a href="#gallery" data-section="gallery" class="nav-link nav-float shrink-0 rounded-xl px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-extrabold text-tkjBlack">
+                            Gallery
+                        </a>
+                        <a href="#developer" data-section="developer" class="nav-link nav-float shrink-0 rounded-xl px-3.5 sm:px-4 py-1.5 text-xs sm:text-sm font-extrabold text-tkjBlack">
+                            Developer
+                        </a>
+                    </nav>
+
+                    <!-- Tombol Pengaturan Versi Desktop (Tampil di ujung kanan header) -->
+                    <div class="hidden md:block shrink-0">
+                        <button type="button" onclick="toggleSettingsPanel(event)" aria-label="Buka Pengaturan Tema"
+                            class="settings-trigger-btn group flex items-center gap-2 rounded-xl bg-tkjYellow hover:bg-yellow-300 px-3.5 py-2 text-tkjBlack neo-btn cursor-pointer select-none">
+                            <i class="fa-solid fa-gear text-sm transition-transform duration-500 group-hover:rotate-90"></i>
+                            <span class="text-xs font-display font-black uppercase tracking-wider">Pengaturan</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dropdown Panel Pengaturan Tema (Muncul rapi di bawah header sebelah kanan) -->
+        <div id="settings-widget" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div id="settings-panel" class="hidden absolute right-4 sm:right-6 lg:right-8 top-2 z-50 w-72 sm:w-80 rounded-2xl bg-white p-4 neo-card shadow-2xl transition-all duration-300">
+                <div class="flex items-center justify-between border-b-2 border-current/20 pb-2.5 mb-3">
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-sliders text-sm"></i>
+                        <span class="font-display text-xs sm:text-sm font-black uppercase tracking-wider">Pengaturan Tema</span>
+                    </div>
+                    <button type="button" onclick="closeSettingsPanel()" aria-label="Tutup Pengaturan" class="h-7 w-7 rounded-lg flex items-center justify-center border border-current/30 hover:opacity-80 text-xs font-black cursor-pointer">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <p class="text-[11px] font-bold opacity-80 mb-3">
+                    Pilih tampilan visual &amp; efek animasi website:
+                </p>
+
+                <div class="space-y-2.5">
+                    <!-- Opsi 1: Default Neo-Brutalism -->
+                    <button type="button" onclick="applyTheme('default')" id="btn-theme-default"
+                        class="theme-option-btn w-full flex items-center justify-between rounded-xl p-2.5 text-left border-2 border-tkjBlack bg-tkjYellow text-tkjBlack font-bold text-xs transition-all cursor-pointer">
+                        <div class="flex items-center gap-2.5">
+                            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white border border-tkjBlack text-tkjBlack">
+                                <i class="fa-solid fa-sun"></i>
+                            </span>
+                            <div>
+                                <span class="block font-display font-black text-xs">Default</span>
+                            </div>
+                        </div>
+                        <i class="theme-check fa-solid fa-circle-check text-sm"></i>
+                    </button>
+
+                    <!-- Opsi 2: Cyber (Hacker / Matrix) -->
+                    <button type="button" onclick="applyTheme('cyber')" id="btn-theme-cyber"
+                        class="theme-option-btn w-full flex items-center justify-between rounded-xl p-2.5 text-left border-2 border-emerald-500/60 bg-slate-950 text-emerald-400 font-bold text-xs transition-all hover:border-emerald-400 cursor-pointer">
+                        <div class="flex items-center gap-2.5">
+                            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-emerald-950 border border-emerald-400 text-emerald-400">
+                                <i class="fa-solid fa-user-secret"></i>
+                            </span>
+                            <div>
+                                <span class="block font-cyber font-black text-xs tracking-wider">CYBER</span>
+                            </div>
+                        </div>
+                        <i class="theme-check fa-solid fa-circle-check text-sm hidden"></i>
+                    </button>
+
+                    <!-- Opsi 3: Neon (Glowing Lights) -->
+                    <button type="button" onclick="applyTheme('neon')" id="btn-theme-neon"
+                        class="theme-option-btn w-full flex items-center justify-between rounded-xl p-2.5 text-left border-2 border-cyan-400/60 bg-indigo-950 text-cyan-300 font-bold text-xs transition-all hover:border-fuchsia-400 cursor-pointer">
+                        <div class="flex items-center gap-2.5">
+                            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-fuchsia-950 border border-cyan-400 text-fuchsia-400">
+                                <i class="fa-solid fa-bolt"></i>
+                            </span>
+                            <div>
+                                <span class="block font-neon font-black text-xs tracking-wider">NEON</span>
+                            </div>
+                        </div>
+                        <i class="theme-check fa-solid fa-circle-check text-sm hidden"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- =========================================================
+         3. KONTEN UTAMA WEBSITE
+    ========================================================== -->
+    <main class="relative z-10">
+        <!-- BAGIAN HOME (HERO SECTION RASIO 16:9) -->
+        <section id="home" class="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+            <div class="reveal relative w-full aspect-video rounded-[28px] overflow-hidden bg-tkjBlack neo-card flex items-center justify-center">
+                <img 
+                    src="https://cdn.zass.in/Bs4QKgg9Gi.jpg" 
+                    onerror="this.onerror=null;this.src='https://placehold.co/1600x900/0F172A/FACC15?text=Server+Room+XII+TKJ';"
+                    alt="Laboratorium Jaringan Kelas XII TKJ SMK Zainul Ulum" 
+                    class="absolute inset-0 h-full w-full object-cover object-center scale-105 transition-transform duration-1000 hover:scale-100"
+                >
+                <div class="absolute inset-0 bg-gradient-to-t from-tkjBlack/90 via-tkjBlack/65 to-tkjNavy/55"></div>
+
+                <div class="relative z-10 px-4 sm:px-10 text-center max-w-3xl mx-auto flex flex-col items-center">
+                    <span class="mb-3 sm:mb-4 inline-block rounded-full bg-tkjYellow border-2 border-tkjBlack px-4 py-1 text-[11px] sm:text-xs font-black uppercase tracking-wider text-tkjBlack shadow-[3px_3px_0px_#0F172A]">
+                        SMK Zainul Ulum
+                    </span>
+                    <h2 class="font-display text-2xl sm:text-5xl md:text-6xl font-black text-white tracking-tight drop-shadow-lg leading-tight">
+                        Welcome to <span class="text-tkjYellow">XII TKJ</span>
+                    </h2>
+                    <div class="my-3 sm:my-5 h-2 w-24 rounded-full bg-tkjBlue border border-tkjBlack"></div>
+                    <p class="text-xs sm:text-lg md:text-xl font-semibold text-slate-100 leading-relaxed drop-shadow max-w-2xl">
+                        "Jadikan setiap hari petualangan, raih impian, ukir prestasi."
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN TENTANG XII TKJ -->
+        <section id="tentang" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto">
+            <div class="reveal text-center max-w-3xl mx-auto mb-10">
+                <div class="mb-3 inline-flex items-center gap-2 rounded-full bg-tkjBlack px-4 py-1 text-xs font-extrabold uppercase tracking-wider text-tkjYellow">
+                    <span>Profil Kelas</span>
+                    <span class="h-2 w-2 rounded-full bg-tkjYellow"></span>
+                    <span class="h-2 w-2 rounded-full bg-tkjBlue"></span>
+                </div>
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-black text-tkjNavy mb-4">
+                    Tentang XII TKJ
+                </h2>
+                <p class="text-sm sm:text-lg text-slate-800 leading-relaxed font-semibold">
+                    XII TKJ adalah rumah bagi para calon ahli teknologi masa depan, disini kami belajar, berbagi, dan berproses bersama untuk mencapai impian di dunia teknik komputer dan jaringan.
+                </p>
+            </div>
+
+            <!-- Gambar Rasio 16:9 dengan Statistik Girl & Boy -->
+            <div class="reveal delay-100 relative w-full aspect-video rounded-[28px] overflow-hidden bg-tkjBlack neo-card flex items-center justify-center">
+                <img 
+                    src="https://cdn.zass.in/3I1gJKcUvi.jpg" 
+                    onerror="this.onerror=null;this.src='https://placehold.co/1600x900/1E3A8A/FFFFFF?text=Kebersamaan+XII+TKJ';"
+                    alt="Kebersamaan Siswa Kelas XII TKJ" 
+                    class="absolute inset-0 h-full w-full object-cover opacity-40"
+                >
+                <div class="absolute inset-0 bg-gradient-to-br from-tkjBlack/65 via-tkjNavy/55 to-tkjBlack/75"></div>
+
+                <div class="relative z-10 w-full max-w-xl px-5 sm:px-8">
+                    <div class="grid grid-cols-2 gap-4 sm:gap-8">
+                        <div class="flex flex-col items-center justify-center rounded-2xl bg-tkjYellow p-5 sm:p-8 text-center border-2 border-tkjBlack shadow-[5px_5px_0px_#0F172A] transition-transform duration-300 hover:-translate-y-1.5">
+                            <span class="font-display text-4xl sm:text-6xl md:text-7xl font-black text-tkjBlack leading-none">
+                                3
+                            </span>
+                            <span class="mt-2 sm:mt-3 font-display text-base sm:text-2xl font-black uppercase tracking-widest text-tkjBlack">
+                                Girl
+                            </span>
+                        </div>
+
+                        <div class="flex flex-col items-center justify-center rounded-2xl bg-tkjBlue p-5 sm:p-8 text-center border-2 border-tkjBlack shadow-[5px_5px_0px_#0F172A] transition-transform duration-300 hover:-translate-y-1.5">
+                            <span class="font-display text-4xl sm:text-6xl md:text-7xl font-black text-tkjBlack leading-none">
+                                5
+                            </span>
+                            <span class="mt-2 sm:mt-3 font-display text-base sm:text-2xl font-black uppercase tracking-widest text-tkjBlack">
+                                Boy
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN STRUKTUR KELAS -->
+        <section id="struktur" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+            <div class="reveal text-center mb-12">
+                <div class="mb-3 inline-flex items-center gap-2 rounded-full bg-tkjYellow border-2 border-tkjBlack px-4 py-1 text-xs font-black uppercase tracking-wider text-tkjBlack shadow-[3px_3px_0px_#0F172A]">
+                    <i class="fa-solid fa-sitemap"></i>
+                    <span>Bagan Organisasi</span>
+                </div>
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-black text-tkjNavy mb-2">
+                    Struktur Kelas
+                </h2>
+                <p class="text-sm sm:text-base font-bold text-slate-700">
+                    Struktur kelas XII TKJ SMK Zainul Ulum
+                </p>
+            </div>
+
+            <div class="reveal delay-100 flex flex-col items-center">
+                <!-- 1. TINGKAT ATAS: WALI KELAS -->
+                <div class="relative z-10 w-full max-w-xs">
+                    <div class="rounded-2xl bg-tkjYellow p-5 text-center neo-card neo-card-hover">
+                        <span class="inline-block rounded-full bg-emerald-400 px-3.5 py-1 teks-[11px] font-black uppercase tracking-wider teks-tkjBlack mb-3">
+                            Wali Kelas
+                        </span>
+                        <div class="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-2xl bg-white border-2 border-tkjBlack text-tkjBlack text-2xl shadow-[3px_3px_0px_#0F172A]">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h3 class="font-display text-base sm:text-lg font-black text-tkjBlack">
+                            sofiyatul fuadah S.Kom
+                        </h3>
+                        <p class="text-xs font-bold text-slate-800 mt-0.5">Pembimbing TKJ</p>
+                    </div>
+                </div>
+
+                <div class="h-10 w-1 bg-tkjBlack"></div>
+
+                <!-- 2. TINGKAT TENGAH: KETUA KELAS -->
+                <div class="relative z-10 w-full max-w-xs">
+                    <div class="rounded-2xl bg-tkjBlue p-5 text-center neo-card neo-card-hover">
+                        <span class="inline-block rounded-full bg-white border-2 border-tkjBlack px-3.5 py-1 text-[11px] font-black uppercase tracking-wider text-tkjBlack mb-3">
+                            Ketua Kelas
+                        </span>
+                        <div class="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-2xl bg-tkjYellow border-2 border-tkjBlack text-tkjBlack text-xl shadow-[3px_3px_0px_#0F172A]">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <h3 class="font-display text-base sm:text-lg font-black text-tkjBlack">
+                            Riski
+                        </h3>
+                        <p class="text-xs font-bold text-slate-900 mt-0.5"> </p>
+                    </div>
+                </div>
+
+                <div class="h-8 w-1 bg-tkjBlack"></div>
+                <div class="w-4/5 max-w-4xl border-t-4 border-tkjBlack rounded-t-xl h-6 relative flex justify-between">
+                    <span class="h-6 w-1 bg-tkjBlack -mt-1"></span>
+                    <span class="h-6 w-1 bg-tkjBlack -mt-1 hidden sm:block"></span>
+                    <span class="h-6 w-1 bg-tkjBlack -mt-1 hidden lg:block"></span>
+                    <span class="h-6 w-1 bg-tkjBlack -mt-1"></span>
+                </div>
+
+                <div class="mb-6 inline-flex items-center gap-2 rounded-full bg-emerald-400 px-5 py1.5 text-xs sm:text-sm font-black text-tkjBlack shadow-[3px_3px_0px_#38DF8]">
+                    <i class="fa-solid fa-users"></i>
+                    <span>Anggota Kelas (5 Boy &amp; 3 Girl)</span>
+                </div>
+
+                <!-- 3. TINGKAT BAWAH: 8 ANGGOTA KELAS -->
+                <div class="w-full grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-5">
+                    <div class="rounded-2xl bg-white p-4 text-center neo-card neo-card-hover">
+                        <div class="mx-auto mb-2.5 flex h-12 w-12 items-center justify-center rounded-xl bg-tkjBlue border-2 border-tkjBlack text-tkjBlack font-bold text-base shadow-[2px_2px_0px_#0F172A]">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="inline-block rounded-md bg-tkjBlue/30 border border-tkjBlack px-2 py-0.5 text-[10px] font-black text-tkjBlack uppercase">Anggota</span>
+                        <h4 class="font-display text-sm font-extrabold text-tkjBlack mt-1.5">Alif</h4>
+                    </div>
+
+                    <div class="rounded-2xl bg-white p-4 text-center neo-card neo-card-hover">
+                        <div class="mx-auto mb-2.5 flex h-12 w-12 items-center justify-center rounded-xl bg-tkjBlue border-2 border-tkjBlack text-tkjBlack font-bold text-base shadow-[2px_2px_0px_#0F172A]">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="inline-block rounded-md bg-tkjBlue/30 border border-tkjBlack px-2 py-0.5 text-[10px] font-black text-tkjBlack uppercase">Anggota</span>
+                        <h4 class="font-display text-sm font-extrabold text-tkjBlack mt-1.5">Riski</h4>
+                    </div>
+
+                    <div class="rounded-2xl bg-white p-4 text-center neo-card neo-card-hover">
+                        <div class="mx-auto mb-2.5 flex h-12 w-12 items-center justify-center rounded-xl bg-tkjBlue border-2 border-tkjBlack text-tkjBlack font-bold text-base shadow-[2px_2px_0px_#0F172A]">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="inline-block rounded-md bg-tkjBlue/30 border border-tkjBlack px-2 py-0.5 text-[10px] font-black text-tkjBlack uppercase">Anggota</span>
+                        <h4 class="font-display text-sm font-extrabold text-tkjBlack mt-1.5">Vian</h4>
+                    </div>
+
+                    <div class="rounded-2xl bg-white p-4 text-center neo-card neo-card-hover">
+                        <div class="mx-auto mb-2.5 flex h-12 w-12 items-center justify-center rounded-xl bg-tkjBlue border-2 border-tkjBlack text-tkjBlack font-bold text-base shadow-[2px_2px_0px_#0F172A]">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="inline-block rounded-md bg-tkjBlue/30 border border-tkjBlack px-2 py-0.5 text-[10px] font-black text-tkjBlack uppercase">Anggota</span>
+                        <h4 class="font-display text-sm font-extrabold text-tkjBlack mt-1.5">Ali</h4>
+                    </div>
+
+                    <div class="rounded-2xl bg-white p-4 text-center neo-card neo-card-hover">
+                        <div class="mx-auto mb-2.5 flex h-12 w-12 items-center justify-center rounded-xl bg-tkjBlue border-2 border-tkjBlack text-tkjBlack font-bold text-base shadow-[2px_2px_0px_#0F172A]">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="inline-block rounded-md bg-tkjBlue/30 border border-tkjBlack px-2 py-0.5 text-[10px] font-black text-tkjBlack uppercase">Anggota</span>
+                        <h4 class="font-display text-sm font-extrabold text-tkjBlack mt-1.5">Revo</h4>
+                    </div>
+
+                    <div class="rounded-2xl bg-white p-4 text-center neo-card neo-card-hover">
+                        <div class="mx-auto mb-2.5 flex h-12 w-12 items-center justify-center rounded-xl bg-tkjYellow border-2 border-tkjBlack text-tkjBlack font-bold text-base shadow-[2px_2px_0px_#0F172A]">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="inline-block rounded-md bg-tkjYellow/50 border border-tkjBlack px-2 py-0.5 text-[10px] font-black text-tkjBlack uppercase">Anggota</span>
+                        <h4 class="font-display text-sm font-extrabold text-tkjBlack mt-1.5">Gisa</h4>
+                    </div>
+
+                    <div class="rounded-2xl bg-white p-4 text-center neo-card neo-card-hover">
+                        <div class="mx-auto mb-2.5 flex h-12 w-12 items-center justify-center rounded-xl bg-tkjYellow border-2 border-tkjBlack text-tkjBlack font-bold text-base shadow-[2px_2px_0px_#0F172A]">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="inline-block rounded-md bg-tkjYellow/50 border border-tkjBlack px-2 py-0.5 text-[10px] font-black text-tkjBlack uppercase">Anggota</span>
+                        <h4 class="font-display text-sm font-extrabold text-tkjBlack mt-1.5">Wulan</h4>
+                    </div>
+
+                    <div class="rounded-2xl bg-white p-4 text-center neo-card neo-card-hover">
+                        <div class="mx-auto mb-2.5 flex h-12 w-12 items-center justify-center rounded-xl bg-tkjYellow border-2 border-tkjBlack text-tkjBlack font-bold text-base shadow-[2px_2px_0px_#0F172A]">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <span class="inline-block rounded-md bg-tkjYellow/50 border border-tkjBlack px-2 py-0.5 text-[10px] font-black text-tkjBlack uppercase">Anggota</span>
+                        <h4 class="font-display text-sm font-extrabold text-tkjBlack mt-1.5">Sifa</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN MEDIA SOSIAL (2 KOLOM GAMBAR: IG & WHATSAPP) -->
+        <section id="media" class="py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="reveal text-center mb-10">
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-black text-tkjNavy mb-3">
+                    Media Sosial
+                </h2>
+                <div class="mx-auto h-2 w-20 rounded-full bg-tkjYellow border border-tkjBlack"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer"
+                   class="reveal delay-100 group relative overflow-hidden rounded-[26px] bg-tkjYellow neo-card neo-card-hover block">
+                    <div class="aspect-video w-full overflow-hidden relative">
+                        <img 
+                            src="https://cdn.zass.in/7PAsEe9QEg.jpg" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/900x506/1E3A8A/FACC15?text=Instagram+XII+TKJ';"
+                            alt="Instagram Kelas XII TKJ" 
+                            class="h-full w-full object-cover opacity-85 transition-transform duration-500 group-hover:scale-110"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-tkjBlack/90 via-tkjBlack/45 to-transparent"></div>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                            <div class="mb-3 flex h-16 w-16 items-center justify-center rounded-2xl bg-tkjYellow border-2 border-tkjBlack text-tkjBlack text-3xl shadow-[3px_3px_0px_#0F172A] transition-transform duration-300 group-hover:scale-110">
+                                <i class="fa-brands fa-instagram"></i>
+                            </div>
+                            <h3 class="font-display text-xl sm:text-2xl font-black text-white">Instagram</h3>
+                            <p class="mt-1 rounded-full bg-tkjYellow border border-tkjBlack px-3 py-0.5 text-xs font-extrabold text-tkjBlack">@yp.zainululum</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://wa.me/" target="_blank" rel="noopener noreferrer"
+                   class="reveal delay-200 group relative overflow-hidden rounded-[26px] bg-tkjBlue neo-card neo-card-hover block">
+                    <div class="aspect-video w-full overflow-hidden relative">
+                        <img 
+                            src="https://cdn.zass.in/w1adXsRl31.jpg" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/900x506/0F172A/38BDF8?text=WhatsApp+XII+TKJ';"
+                            alt="WhatsApp Kelas XII TKJ" 
+                            class="h-full w-full object-cover opacity-85 transition-transform duration-500 group-hover:scale-110"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-tkjBlack/90 via-tkjBlack/45 to-transparent"></div>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+                            <div class="mb-3 flex h-16 w-16 items-center justify-center rounded-2xl bg-tkjBlue border-2 border-tkjBlack text-tkjBlack text-3xl shadow-[3px_3px_0px_#0F172A] transition-transform duration-300 group-hover:scale-110">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <h3 class="font-display text-xl sm:text-2xl font-black text-white">WhatsApp</h3>
+                            <p class="mt-1 rounded-full bg-tkjBlue border border-tkjBlack px-3 py-0.5 text-xs font-extrabold text-tkjBlack">tkj 12</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- BAGIAN GALLERY -->
+        <section id="gallery" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 neo-dark-dot border-y-2 border-tkjBlack text-white mt-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="reveal text-center mb-12">
+                    <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-black text-white mb-2">
+                        Gallery
+                    </h2>
+                    <p class="inline-block rounded-full bg-tkjYellow border-2 border-tkjBlack px-4 py-1 text-sm sm:text-base font-black text-tkjBlack tracking-wide shadow-[3px_3px_0px_#38BDF8]">
+                        Moment Spesial
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div onclick="openLightbox(this)" class="reveal delay-100 group relative aspect-video overflow-hidden rounded-2xl border-2 border-tkjYellow bg-slate-900 cursor-pointer shadow-[5px_5px_0px_#38BDF8] transition-all duration-300 hover:-translate-y-1.5">
+                        <img src="https://cdn.zass.in/UrhLrrOXoW.jpg"
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x450/1E3A8A/FACC15?text=Praktik+Jaringan+1';"
+                             alt="Moment Spesial 1"
+                             class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-tkjBlack/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                            <span class="rounded-lg bg-tkjYellow border border-tkjBlack px-2.5 py-1 text-xs font-black text-tkjBlack">3 Desember 2026</span>
+                        </div>
+                    </div>
+
+                    <div onclick="openLightbox(this)" class="reveal delay-200 group relative aspect-video overflow-hidden rounded-2xl border-2 border-tkjBlue bg-slate-900 cursor-pointer shadow-[5px_5px_0px_#FACC15] transition-all duration-300 hover:-translate-y-1.5">
+                        <img src="https://cdn.zass.in/jEtrNBNtKV.jpg"
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x450/1D4ED8/FFFFFF?text=Konfigurasi+Server+2';"
+                             alt="Konfigurasi Server & Mikrotik"
+                             class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-tkjBlack/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                            <span class="rounded-lg bg-tkjBlue border border-tkjBlack px-2.5 py-1 text-xs font-black text-tkjBlack">13 Agustus 2026</span>
+                        </div>
+                    </div>
+
+                    <div onclick="openLightbox(this)" class="reveal delay-300 group relative aspect-video overflow-hidden rounded-2xl border-2 border-tkjYellow bg-slate-900 cursor-pointer shadow-[5px_5px_0px_#38BDF8] transition-all duration-300 hover:-translate-y-1.5">
+                        <img src="https://cdn.zass.in/NTdOSCHTf5.jpg"
+                             onerror="this.onerror=null;this.src='https://placehold.co/800x450/0F172A/FACC15?text=Perakitan+PC+3';"
+                             alt="Perakitan & Troubleshooting PC"
+                             class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-tkjBlack/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+                            <span class="rounded-lg bg-tkjYellow border border-tkjBlack px-2.5 py-1 text-xs font-black text-tkjBlack">3 Desember 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGIAN DEVELOPER -->
+        <section id="developer" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
+            <div class="reveal text-center mb-10">
+                <span class="inline-flex items-center gap-2 rounded-full bg-tkjBlack px-4 py-1 text-xs font-extrabold uppercase tracking-wider text-tkjYellow mb-3">
+                    <i class="fa-solid fa-code"></i>
+                    Creator Profile
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-black text-tkjNavy mb-2">
+                    Developer
+                </h2>
+            </div>
+
+            <div class="reveal delay-100 relative overflow-hidden rounded-[28px] bg-white p-6 sm:p-10 text-tkjBlack neo-card">
+                <div class="flex flex-col md:flex-row items-center md:items-start gap-7 sm:gap-9">
+                    <div class="shrink-0 flex flex-col items-center">
+                        <div class="flex h-28 w-28 sm:h-32 sm:w-32 items-center justify-center rounded-3xl bg-tkjYellow border-2 border-tkjBlack text-tkjBlack text-4xl sm:text-5xl shadow-[4px_4px_0px_#0F172A]">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <span class="mt-3.5 inline-flex items-center gap-1.5 rounded-full bg-tkjBlack px-3.5 py-1 text-xs font-extrabold text-tkjYellow">
+                            <i class="fa-solid fa-terminal text-[10px]"></i>
+                            Web Developer
+                        </span>
+                    </div>
+
+                    <div class="flex-1 w-full text-center md:text-left">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 mb-6">
+                            <div class="rounded-2xl bg-tkjYellow/25 border-2 border-tkjBlack p-3.5 shadow-[3px_3px_0px_#0F172A]">
+                                <span class="block text-[11px] font-black uppercase tracking-wider text-tkjNavy mb-1">
+                                    <i class="fa-solid fa-id-card mr-1"></i> Nama
+                                </span>
+                                <p class="font-display text-sm sm:text-base font-black text-tkjBlack">
+                                    Vynn TKJ
+                                </p>
+                            </div>
+
+                            <div class="rounded-2xl bg-tkjBlue/25 border-2 border-tkjBlack p-3.5 shadow-[3px_3px_0px_#0F172A]">
+                                <span class="block text-[11px] font-black uppercase tracking-wider text-tkjNavy mb-1">
+                                    <i class="fa-solid fa-cake-candles mr-1"></i> Umur
+                                </span>
+                                <p class="font-display text-sm sm:text-base font-black text-tkjBlack">
+                                    18 Tahun
+                                </p>
+                            </div>
+
+                            <div class="rounded-2xl bg-slate-100 border-tkjBlack p-3.5 shadow-[3px_3px_0px_#0F172A]">
+                                <span class="block text-[11px] font-black uppercase tracking-wider text-tkjNavy mb-1">
+                                    <i class="fa-solid fa-graduation-cap mr-1"></i> Kelas
+                                </span>
+                                <p class="font-display text-sm sm:text-base font-black text-tkjBlack">
+                                    XII TKJ
+                                </p>
+                            </>
+                        </div>
+
+                        <div class="rounded-2xl bg-slate-50 border-2 border-tkjBlack p-5 text-left mb-6 shadow-[4px_4px_0px_#0F172A]">
+                            <h3 class="font-display text-sm sm:text-base font-black text-tkjNavy mb-2 flex items-center gap-2">
+                                <i class="fa-solid fa-user-astronaut text-tkjBlack"></i>
+                                <span>About me</span>
+                            </h3>
+                            <p class="text-xs sm:text-sm text-slate-800 font-medium leading-relaxed">
+                                Halo! Saya adalah siswa kelas XII Teknik Komputer dan Jaringan di SMK Zainul Ulum 
+                                dan saya suka mempelajari hal yang baru seperti membuat website ini
+                            </p>
+                        </div>
+
+                        <div class="rounded-2xl bg-tkjYellow/20 border-2 border-tkjBlack p-5 text-left shadow-[4px_4px_0px_#0F172A]">
+                            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                                <h3 class="font-display text-sm sm:text-base font-black text-tkjBlack flex items-center gap-2">
+                                    <i class="fa-solid fa-paper-plane text-tkjNavy"></i>
+                                    <span>Hubungi Developer</span>
+                                </h3>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+                                <a href="https://wa.me/6283852241194?s=t"
+                                   target="_blank" rel="noopener noreferrer"
+                                   class="flex items-center justify-center gap-2 rounded-xl bg-emerald-400 hover:bg-emerald-300 px-4 py-3 text-xs sm:text-sm font-black text-tkjBlack neo-btn">
+                                    <i class="fa-brands fa-whatsapp text-base"></i>
+                                    <span>WhatsApp</span>
+                                </a>
+
+                                <a href="https://www.instagram.com/vizaleaa_?bqrl=MWVjams1czlueDNmYg=="
+                                   target="_blank" rel="noopener noreferrer"
+                                   class="flex items-center justify-center gap-2 rounded-xl bg-pink-500 hover:bg-pink-400 px-4 py-3 text-xs sm:text-sm font-black text-white neo-btn">
+                                    <i class="fa-brands fa-instagram text-base"></i>
+                                    <span>Instagram</span>
+                                </a>
+
+                                <a href="https://youtube.com/@ryeestecu?si=fQYeWtZUGG2jM3ID"
+                                   target="_blank" rel="noopener noreferrer"
+                                   class="flex items-center justify-center gap-2 rounded-xl bg-red-500 hover:bg-red-400 px-4 py-3 text-xs sm:text-sm font-black text-white neo-btn">
+                                    <i class="fa-brands fa-youtube text-base"></i>
+                                    <span>YouTube</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================================
+         4. FOOTER
+    ========================================================== -->
+    <footer class="relative z-10 bg-tkjBlack border-t-2 border-tkjBlack py-8 px-4 text-center">
+        <div class="max-w-4xl mx-auto flex flex-col items-center justify-center">
+            <p class="font-display text-base sm:text-lg font-black tracking-widest text-tkjYellow uppercase">
+                vynn tkj
+            </p>
+            <p class="mt-1 text-xs sm:text-sm font-bold text-slate-300">
+                &copy;2026
+            </p>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         MODAL LIGHTBOX UNTUK PREVIEW FOTO GALLERY
+    ========================================================== -->
+    <div id="lightbox-modal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden items-center justify-center bg-tkjBlack/85 p-4 backdrop-blur-sm">
+        <div class="relative max-w-4xl w-full rounded-3xl bg-white p-3 sm:p-4 border-2 border-tkjBlack shadow-[8px_8px_0px_#FACC15]" onclick="event.stopPropagation()">
+            <div class="flex items-center justify-between mb-3 px-1">
+                <p id="lightbox-caption" class="font-display text-sm sm:text-lg font-black text-tkjBlack"></p>
+                <button onclick="closeLightbox()" aria-label="Tutup Preview" class="rounded-xl bg-tkjYellow px-3.5 py-1 text-xs sm:text-sm font-black text-tkjBlack neo-btn">
+                    Tutup &times;
+                </button>
+            </div>
+            <img id="lightbox-img" src="" alt="Preview Moment Spesial" class="w-full aspect-video object-cover rounded-2xl border-2 border-tkjBlack">
+        </div>
+    </div>
+
+    <!-- =========================================================
+         JAVASCRIPT: INTRO, MATRIX RAIN, THEME SWITCHER & HEADER INTRO LOOP
+    ========================================================== -->
+    <script>
+        document.body.style.overflow = 'hidden';
+        let isEntering = false;
+
+        /**
+         * Animasi Loading Halaman Intro 1% - 100%
+         */
+        function enterSite() {
+            if (isEntering) return;
+            isEntering = true;
+
+            const enterBox = document.getElementById('enter-box');
+            const loadingBox = document.getElementById('loading-box');
+            const loadingPercent = document.getElementById('loading-percent');
+            const loadingBar = document.getElementById('loading-bar');
+            const introScreen = document.getElementById('intro-screen');
+
+            if (enterBox) enterBox.classList.add('hidden');
+            if (loadingBox) {
+                loadingBox.classList.remove('hidden');
+                loadingBox.classList.add('flex');
+            }
+
+            const duration = 1800;
+            const startTime = performance.now();
+
+            function step(now) {
+                const elapsed = now - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const eased = 1 - Math.pow(1 - progress, 3);
+                const percent = Math.max(1, Math.round(eased * 100));
+
+                if (loadingPercent) loadingPercent.textContent = percent + '%';
+                if (loadingBar) loadingBar.style.width = percent + '%';
+
+                if (progress < 1) {
+                    requestAnimationFrame(step);
+                } else {
+                    setTimeout(() => {
+                        if (introScreen) {
+                            introScreen.classList.add('intro-exit');
+                            setTimeout(() => {
+                                introScreen.style.display = 'none';
+                            }, 750);
+                        }
+                        document.body.style.overflow = '';
+                        triggerScrollReveal();
+                    }, 250);
+                }
+            }
+
+            requestAnimationFrame(step);
+        }
+
+        const enterBtnEl = document.getElementById('enter-btn');
+        if (enterBtnEl) {
+            enterBtnEl.addEventListener('click', function (e) {
+                e.preventDefault();
+                enterSite();
+            });
+            enterBtnEl.addEventListener('touchend', function (e) {
+                e.preventDefault();
+                enterSite();
+            }, { passive: false });
+        }
+
+        /**
+         * =========================================================
+         * SISTEM PENGATURAN TEMA (DEFAULT, CYBER HACKER, NEON)
+         * =========================================================
+         */
+        let currentTheme = 'default';
+        let matrixAnimFrame = null;
+        let cyberBrandInterval = null;
+
+        function toggleSettingsPanel(event) {
+            if (event) event.stopPropagation();
+            const panel = document.getElementById('settings-panel');
+            if (!panel) return;
+            panel.classList.toggle('hidden');
+        }
+
+        function closeSettingsPanel() {
+            const panel = document.getElementById('settings-panel');
+            if (panel) panel.classList.add('hidden');
+        }
+
+        // Tutup panel pengaturan jika klik di luar panel atau tombol pemicu di header
+        document.addEventListener('click', (e) => {
+            const panel = document.getElementById('settings-panel');
+            const isTrigger = e.target.closest('.settings-trigger-btn');
+            if (panel && !panel.classList.contains('hidden') && !panel.contains(e.target) && !isTrigger) {
+                panel.classList.add('hidden');
+            }
+        });
+
+        /**
+         * Animasi Hujan Matrix (Atas ke Bawah) untuk Tema Cyber
+         */
+        function startMatrixRain() {
+            const canvas = document.getElementById('matrix-canvas');
+            if (!canvas) return;
+            canvas.classList.remove('hidden');
+
+            const ctx = canvas.getContext('2d');
+            let width = canvas.width = window.innerWidth;
+            let height = canvas.height = window.innerHeight;
+
+            const matrixChars = '0101101010101010101001010101';
+            const fontSize = 15;
+            let columns = Math.floor(width / fontSize);
+            let drops = Array.from({ length: columns }, () => Math.floor(Math.random() * -40));
+
+            function handleResize() {
+                if (currentTheme !== 'cyber') return;
+                width = canvas.width = window.innerWidth;
+                height = canvas.height = window.innerHeight;
+                columns = Math.floor(width / fontSize);
+                drops = Array.from({ length: columns }, (_, i) => drops[i] || Math.floor(Math.random() * -30));
+            }
+
+            window.addEventListener('resize', handleResize);
+            canvas._resizeHandler = handleResize;
+
+            let lastDraw = 0;
+            const fpsInterval = 42; // Kecepatan hujan matrix halus
+
+            function drawMatrix(timestamp) {
+                if (currentTheme !== 'cyber') return;
+                matrixAnimFrame = requestAnimationFrame(drawMatrix);
+
+                if (timestamp - lastDraw < fpsInterval) return;
+                lastDraw = timestamp;
+
+                ctx.fillStyle = 'rgba(2, 8, 4, 0.08)';
+                ctx.fillRect(0, 0, width, height);
+
+                ctx.font = `bold ${fontSize}px "Share Tech Mono", monospace`;
+
+                for (let i = 0; i < drops.length; i++) {
+                    const char = matrixChars[Math.floor(Math.random() * matrixChars.length)];
+                    const x = i * fontSize;
+                    const y = drops[i] * fontSize;
+
+                    // Kepala hujan berwarna hijau terang/putih menyala
+                    if (Math.random() > 0.92) {
+                        ctx.fillStyle = '#ccffdd';
+                    } else if (Math.random() > 0.65) {
+                        ctx.fillStyle = '#00ff41';
+                    } else {
+                        ctx.fillStyle = '#059669';
+                    }
+
+                    ctx.fillText(char, x, y);
+
+                    if (y > height && Math.random() > 0.975) {
+                        drops[i] = 0;
+                    }
+                    drops[i]++;
+                }
+            }
+
+            if (matrixAnimFrame) cancelAnimationFrame(matrixAnimFrame);
+            matrixAnimFrame = requestAnimationFrame(drawMatrix);
+        }
+
+        function stopMatrixRain() {
+            const canvas = document.getElementById('matrix-canvas');
+            if (matrixAnimFrame) {
+                cancelAnimationFrame(matrixAnimFrame);
+                matrixAnimFrame = null;
+            }
+            if (canvas) {
+                if (canvas._resizeHandler) {
+                    window.removeEventListener('resize', canvas._resizeHandler);
+                }
+                const ctx = canvas.getContext('2d');
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                canvas.classList.add('hidden');
+            }
+        }
+
+        /**
+         * Animasi Intro Teks Matrix Berulang pada Header ("KELAS", "XII TKJ", "SMK ZAINUL ULUM")
+         */
+        function startCyberHeaderIntroLoop() {
+            stopCyberHeaderIntroLoop();
+
+            const targets = [
+                document.getElementById('brand-kelas'),
+                document.getElementById('brand-tkj-pill'),
+                document.getElementById('brand-sekolah')
+            ].filter(Boolean);
+
+            const glitchPool = '0101101010101010101001010101';
+
+            function runScrambleCycle() {
+                if (currentTheme !== 'cyber') return;
+
+                targets.forEach((el, idx) => {
+                    const originalText = el.getAttribute('data-original') || el.textContent.trim();
+                    let iteration = 0;
+                    const delayStart = idx * 180;
+
+                    setTimeout(() => {
+                        const stepTimer = setInterval(() => {
+                            if (currentTheme !== 'cyber') {
+                                clearInterval(stepTimer);
+                                el.textContent = originalText;
+                                return;
+                            }
+
+                            el.textContent = originalText
+                                .split('')
+                                .map((letter, index) => {
+                                    if (letter === ' ') return ' ';
+                                    if (index < iteration) {
+                                        return originalText[index];
+                                    }
+                                    return glitchPool[Math.floor(Math.random() * glitchPool.length)];
+                                })
+                                .join('');
+
+                            if (iteration >= originalText.length) {
+                                clearInterval(stepTimer);
+                                el.textContent = originalText;
+                            }
+
+                            iteration += 0.45;
+                        }, 45);
+                    }, delayStart);
+                });
+            }
+
+            // Jalankan langsung saat masuk tema Cyber, lalu ulangi setiap 3.8 detik
+            runScrambleCycle();
+            cyberBrandInterval = setInterval(runScrambleCycle, 3800);
+        }
+
+        function stopCyberHeaderIntroLoop() {
+            if (cyberBrandInterval) {
+                clearInterval(cyberBrandInterval);
+                cyberBrandInterval = null;
+            }
+            ['brand-kelas', 'brand-tkj-pill', 'brand-sekolah'].forEach((id) => {
+                const el = document.getElementById(id);
+                if (el && el.getAttribute('data-original')) {
+                    el.textContent = el.getAttribute('data-original');
+                }
+            });
+        }
+
+        /**
+         * Terapkan Tema yang Dipilih ('default', 'cyber', atau 'neon')
+         */
+        function applyTheme(themeName) {
+            currentTheme = themeName;
+            document.body.classList.remove('theme-cyber', 'theme-neon');
+
+            // Reset animasi tema sebelumnya
+            stopMatrixRain();
+            stopCyberHeaderIntroLoop();
+
+            if (themeName === 'cyber') {
+                document.body.classList.add('theme-cyber');
+                startMatrixRain();
+                startCyberHeaderIntroLoop();
+            } else if (themeName === 'neon') {
+                document.body.classList.add('theme-neon');
+            }
+
+            // Perbarui indikator aktif di dalam panel pengaturan
+            ['default', 'cyber', 'neon'].forEach((t) => {
+                const btn = document.getElementById(`btn-theme-${t}`);
+                if (!btn) return;
+                const checkIcon = btn.querySelector('.theme-check');
+                if (t === themeName) {
+                    btn.classList.add('ring-2', 'ring-offset-2', 'ring-tkjBlack');
+                    if (checkIcon) checkIcon.classList.remove('hidden');
+                } else {
+                    btn.classList.remove('ring-2', 'ring-offset-2', 'ring-tkjBlack');
+                    if (checkIcon) checkIcon.classList.add('hidden');
+                }
+            });
+
+            try {
+                localStorage.setItem('tkj_selected_theme', themeName);
+            } catch (err) {
+                // Abaikan jika penyimpanan lokal dibatasi
+            }
+        }
+
+        // Muat tema tersimpan saat pertama kali dibuka
+        (function initSavedTheme() {
+            try {
+                const saved = localStorage.getItem('tkj_selected_theme');
+                if (saved === 'cyber' || saved === 'neon' || saved === 'default') {
+                    applyTheme(saved);
+                } else {
+                    applyTheme('default');
+                }
+            } catch (e) {
+                applyTheme('default');
+            }
+        })();
+
+        /**
+         * Intersection Observer untuk animasi smooth saat halaman di-scroll
+         */
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, {
+            threshold: 0.12,
+            rootMargin: '0px 0px -40px 0px'
+        });
+
+        function triggerScrollReveal() {
+            const revealElements = document.querySelectorAll('.reveal');
+            revealElements.forEach((el) => revealObserver.observe(el));
+        }
+
+        /**
+         * Active Scroll-Spy pada Menu Navigasi & Efek Header Adaptif saat scroll
+         */
+        function initNavigationScrollSpy() {
+            const header = document.getElementById('main-header');
+            const headerInner = document.getElementById('header-inner');
+            const headerLogoBox = document.getElementById('header-logo-box');
+            const navContainer = document.getElementById('main-nav');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = ['home', 'tentang', 'struktur', 'media', 'gallery', 'developer']
+                .map(id => document.getElementById(id))
+                .filter(Boolean);
+
+            let currentActiveId = 'home';
+            let isManualScrolling = false;
+            let manualScrollTimeout = null;
+
+            function setActiveMenu(sectionId) {
+                if (!sectionId || currentActiveId === sectionId) return;
+                currentActiveId = sectionId;
+
+                navLinks.forEach((link) => {
+                    const targetId = link.getAttribute('data-section');
+                    if (targetId === sectionId) {
+                        link.classList.add('nav-active');
+                        if (navContainer && navContainer.scrollWidth > navContainer.clientWidth) {
+                            const scrollLeftTarget = link.offsetLeft - (navContainer.clientWidth / 2) + (link.offsetWidth / 2);
+                            navContainer.scrollTo({
+                                left: Math.max(0, scrollLeftTarget),
+                                behavior: 'smooth'
+                            });
+                        }
+                    } else {
+                        link.classList.remove('nav-active');
+                    }
+                });
+            }
+
+            navLinks.forEach((link) => {
+                link.addEventListener('click', () => {
+                    const targetId = link.getAttribute('data-section');
+                    if (targetId) {
+                        isManualScrolling = true;
+                        setActiveMenu(targetId);
+                        clearTimeout(manualScrollTimeout);
+                        manualScrollTimeout = setTimeout(() => {
+                            isManualScrolling = false;
+                        }, 900);
+                    }
+                });
+            });
+
+            function handleScroll() {
+                const scrollY = window.scrollY || window.pageYOffset;
+
+                if (header && headerInner && headerLogoBox) {
+                    if (scrollY > 30) {
+                        header.classList.add('shadow-[0_4px_0px_#0F172A]');
+                        headerInner.classList.replace('md:h-20', 'md:h-16');
+                        headerLogoBox.classList.replace('h-12', 'h-10');
+                        headerLogoBox.classList.replace('w-12', 'w-10');
+                    } else {
+                        header.classList.remove('shadow-[0_4px_0px_#0F172A]');
+                        headerInner.classList.replace('md:h-16', 'md:h-20');
+                        headerLogoBox.classList.replace('h-10', 'h-12');
+                        headerLogoBox.classList.replace('w-10', 'w-12');
+                    }
+                }
+
+                if (isManualScrolling) return;
+
+                const headerHeight = header ? header.offsetHeight : 80;
+                const triggerPoint = scrollY + headerHeight + (window.innerHeight * 0.25);
+
+                if ((window.innerHeight + scrollY) >= (document.documentElement.scrollHeight - 20)) {
+                    setActiveMenu('developer');
+                    return;
+                }
+
+                let detectedSection = sections[0] ? sections[0].id : 'home';
+                for (let i = 0; i < sections.length; i++) {
+                    const sec = sections[i];
+                    if (triggerPoint >= sec.offsetTop) {
+                        detectedSection = sec.id;
+                    }
+                }
+                setActiveMenu(detectedSection);
+            }
+
+            window.addEventListener('scroll', handleScroll, { passive: true });
+            handleScroll();
+        }
+
+        /**
+         * Lightbox Preview untuk Gambar Gallery
+         */
+        function openLightbox(cardElement) {
+            const img = cardElement.querySelector('img');
+            const captionEl = cardElement.querySelector('span');
+            const modal = document.getElementById('lightbox-modal');
+            const modalImg = document.getElementById('lightbox-img');
+            const modalCaption = document.getElementById('lightbox-caption');
+
+            if (img && modal && modalImg) {
+                modalImg.src = img.src;
+                modalCaption.textContent = captionEl ? captionEl.textContent : 'Moment Spesial XII TKJ';
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+            }
+        }
+
+        function closeLightbox() {
+            const modal = document.getElementById('lightbox-modal');
+            if (modal) {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+            }
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeLightbox();
+        });
+
+        triggerScrollReveal();
+        initNavigationScrollSpy();
+    </script>
+</body>
+</html>
